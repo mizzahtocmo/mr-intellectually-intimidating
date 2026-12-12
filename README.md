@@ -1,7 +1,7 @@
 # mr-intellectually-intimidating
 To the guy whose brain goes 80 mph
 
-If this letter is for you, your birthday is the key.
+If this letter is for you, your birthday is the password.
 
 Format: MMDD
 Examples: March 1 = 0301, July 22 = 0722
