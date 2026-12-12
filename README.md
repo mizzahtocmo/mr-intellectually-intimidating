@@ -9,4 +9,4 @@ Format: MMDD
 
 Examples: March 1 = 0301, July 22 = 0722
 
-https://www.protectedtext.com/mr-intellectually-intimidating
+[Open the letter](./Letter.pdf).
